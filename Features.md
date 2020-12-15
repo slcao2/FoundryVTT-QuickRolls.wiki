@@ -1,8 +1,8 @@
 # List of Features
 * [In-Card Item Roll](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#in-card-item-roll)
-* Automatic Crit Calculation
-* Automatic Damage Rolls
-* Dice So Nice Integration
+* [Automatic Crit Calculation](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#in-card-item-roll)
+* [Automatic Damage Rolls](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#in-card-item-roll)
+* [Dice So Nice Integration](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#dice-so-nice-integration)
 
 ## In-Card Item Roll
 * Rolling an item from a character sheet will automatically do an attack roll if it has it.
