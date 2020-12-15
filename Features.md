@@ -17,5 +17,12 @@
 * Damage type display on roll expansion.  
 ![Damage Types](https://user-images.githubusercontent.com/6742426/102282833-d7e63f80-3ef6-11eb-8d74-17b242f9bf0f.png)
 ## Automatic Crit Calculation
+* A setting can be enabled to roll either the default dnd5e critical calculation or roll with the crit die as the max amount.
+* If the attack roll is a critical, the damage will automatically be rolled as a critical. Ctrl clicking the damage button will do a normal attack instead of critical.
+![Crit Auto](https://user-images.githubusercontent.com/6742426/102283631-64ddc880-3ef8-11eb-8b01-d53a2ea1a64b.gif)
 ## Automatic Damage Rolls
+* You can set the damage roll to automatically roll for no one, GM-only owned actors, or all actors.
+![Auto Damage](https://user-images.githubusercontent.com/6742426/102283575-52638f00-3ef8-11eb-8e49-917247573817.gif)
 ## Dice So Nice Integration
+* Rolls show the Dice So Nice animation as they are rolled.
+* The result will wait to be displayed on the card if the immediatelyDisplayChatMessages setting is false.
