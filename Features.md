@@ -3,6 +3,7 @@
 * [Automatic Crit Calculation](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#in-card-item-roll)
 * [Automatic Damage Rolls](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#in-card-item-roll)
 * [Dice So Nice Integration](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#dice-so-nice-integration)
+* [Damage Application Buttons](https://github.com/slcao2/FoundryVTT-QuickRolls/wiki/Features#damage-application-buttons)
 
 ## In-Card Item Roll
 * Rolling an item from a character sheet will automatically do an attack roll if it has it.
@@ -31,3 +32,8 @@
 ## Dice So Nice Integration
 * Rolls show the Dice So Nice animation as they are rolled.
 * The result will wait to be displayed on the card if the immediatelyDisplayChatMessages setting is false.
+## Damage Application Buttons
+* Apply normal/double/half/healing damage on selected tokens for the total roll result.
+![Damage Apply Total](https://user-images.githubusercontent.com/6742426/102971884-cafdb900-44bf-11eb-8779-ecacab9c7e03.gif)
+* Apply normal/double/half/healing damage on selected tokens for each individual partial roll result.
+![Damage Apply Partial](https://user-images.githubusercontent.com/6742426/102971897-d650e480-44bf-11eb-8820-bc2c2424a307.gif)
